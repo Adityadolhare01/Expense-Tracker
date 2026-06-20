@@ -1,0 +1,168 @@
+/* ---------- Basic Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* ---------- Container ---------- */
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+}
+
+.subtitle {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Summary Cards ---------- */
+.summary {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  text-align: center;
+  padding: 14px 6px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.card h3 {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+.card p {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.income-card { background: #2ecc71; }
+.expense-card { background: #e74c3c; }
+.balance-card { background: #3498db; }
+
+/* ---------- Form ---------- */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-box input,
+.form-box select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  border-color: #6e8efb;
+}
+
+.form-box button {
+  background: #6e8efb;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-box button:hover {
+  background: #5a78e0;
+}
+
+/* ---------- List of Entries ---------- */
+#list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+#list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7fb;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border-left: 4px solid #ccc;
+}
+
+#list li.income {
+  border-left-color: #2ecc71;
+}
+
+#list li.expense {
+  border-left-color: #e74c3c;
+}
+
+#list li .amount {
+  font-weight: 700;
+}
+
+#list li .amount.income {
+  color: #2ecc71;
+}
+
+#list li .amount.expense {
+  color: #e74c3c;
+}
+
+#list li button {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+#list li button:hover {
+  color: #e74c3c;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  padding: 20px 0;
+}
